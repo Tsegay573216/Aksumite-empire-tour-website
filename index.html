@@ -22,6 +22,7 @@
   gtag('js', new Date());
   gtag('config', 'G-TEE3EEXPFR');
 </script>
+
 <link rel="canonical" href="https://tsegay573216.github.io/Aksumite-empire-tour-website/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="King Ezana Tours &amp; Travel in Ethiopia">
@@ -220,19 +221,25 @@ section h3 {
   margin-top: 12px;
 }
 
-/* St. Mary of Zion photo gallery */
+/* Full-width photo galleries across the website */
 .photo-gallery {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
+  width: 100%;
   margin-top: 15px;
 }
 
+.photo-gallery img,
 .photo-gallery .place-photo {
+  display: block;
   width: 100%;
-  height: 180px;
-  object-fit: cover;
-  margin-top: 0;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 8px;
+  margin: 0;
 }
 
 .video-container {
@@ -423,13 +430,18 @@ footer h3 {
     overflow-wrap: break-word;
   }
 
+  /* Keep all gallery photos full width on mobile */
   .photo-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
   }
 
+  .photo-gallery img,
   .photo-gallery .place-photo {
-    height: 135px;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
   }
 }
 </style>
@@ -732,7 +744,6 @@ with this remarkable environment.
 </p>
 </div>
 
-
 <div class="place-card">
 <h3>Dallol – The Colorful Geothermal Wonderland</h3>
 <p>
@@ -777,12 +788,12 @@ the unique natural beauty of this remote region.
 </p>
 
 <div class="photo-gallery">
-  <img src="FB_IMG_1797013788655.jpg" alt="Erta Ale volcanic landscape in the Afar Region of Ethiopia" style="width:100%; border-radius:10px;">
-  <img src="FB_IMG_1797013920424.jpg" alt="Erta Ale volcanic terrain in Ethiopia" style="width:100%; border-radius:10px;">
-  <img src="FB_IMG_1797014124432.jpg" alt="Erta Ale volcano landscape in the Danakil Depression" style="width:100%; border-radius:10px;">
-  <img src="FB_IMG_1797014239423.jpg" alt="Erta Ale volcanic scenery in Afar" style="width:100%; border-radius:10px;">
+<img class="place-photo" src="FB_IMG_1797013788655.jpg" alt="Erta Ale volcanic landscape in the Afar Region of Ethiopia" loading="lazy">
+<img class="place-photo" src="FB_IMG_1797013920424.jpg" alt="Erta Ale volcanic terrain in Ethiopia" loading="lazy">
+<img class="place-photo" src="FB_IMG_1797014124432.jpg" alt="Erta Ale volcano landscape in the Danakil Depression" loading="lazy">
+<img class="place-photo" src="FB_IMG_1797014239423.jpg" alt="Erta Ale volcanic scenery in Afar" loading="lazy">
 </div>
-</div> 
+</div>
 
 <div class="place-card">
 <h3>Lake Afdera – The Salt Lake of the Danakil Depression</h3>
@@ -797,19 +808,13 @@ striking scenery, learn about local salt harvesting,
 and discover the unique natural environment of Afdera.
 </p>
 
-<img src="IMG_99249b24-bf60-4743-aa11-cb4be12608f7.webp"
-alt="Lake Afdera landscape in Afar"
-style="width:100%; border-radius:10px;">
-
-<img src="IMG_876df9a0-bc57-4064-afd3-11c7529336ec.webp"
-alt="Salt lake scenery at Afdera"
-style="width:100%; border-radius:10px;">
-
-<img src="IMG_3d52bb35-c242-4453-9cac-82b9d24c8188.webp"
-alt="Afdera Lake in the Danakil Depression"
-style="width:100%; border-radius:10px;">
-
+<div class="photo-gallery">
+<img class="place-photo" src="IMG_99249b24-bf60-4743-aa11-cb4be12608f7.webp" alt="Lake Afdera landscape in Afar" loading="lazy">
+<img class="place-photo" src="IMG_876df9a0-bc57-4064-afd3-11c7529336ec.webp" alt="Salt lake scenery at Afdera" loading="lazy">
+<img class="place-photo" src="IMG_3d52bb35-c242-4453-9cac-82b9d24c8188.webp" alt="Afdera Lake in the Danakil Depression" loading="lazy">
 </div>
+</div>
+
 <div class="place-card">
 <h3>Lalibela – The Rock-Hewn Churches</h3>
 <p>
